@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery Produk | musiKita</title>
+    <style>
+        :root {
+            --shopee-orange: #ee4d2d;
+            --shopee-bg: #f5f5f5;
+            --white: #ffffff;
+        }
+
+        body { 
+            margin: 0; 
+            font-family: Arial, sans-serif; 
+            background-color: var(--shopee-bg); 
+        }
+
+        /* HEADER & NAV (Sama dengan Beranda agar Konsisten) */
+        header {
+            background-color: var(--shopee-orange);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .nav-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo { color: white; font-size: 24px; font-weight: bold; text-decoration: none; }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        /* GALLERY CONTENT (Poin B.6) */
+        .gallery-section {
+            margin: 30px auto;
+        }
+
+        .gallery-header {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 5px solid var(--shopee-orange);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 kolom untuk gallery agar gambar lebih besar */
+            gap: 20px;
+        }
+
+        .gallery-item {
+            background: white;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 1px 5px rgba(0,0,0,0.1);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-bottom: 1px solid #eee;
+        }
+
+        .gallery-desc {
+            padding: 15px;
+        }
+
+        .gallery-desc h3 {
+            margin: 0 0 10px 0;
+            color: #333;
+            font-size: 18px;
+        }
+
+        .gallery-desc p {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.5;
+        }
+
+        .tag-kategori {
+            display: inline-block;
+            background: #fff5f1;
+            color: var(--shopee-orange);
+            padding: 4px 8px;
+            font-size: 12px;
+            border-radius: 2px;
+            margin-bottom: 10px;
+            border: 1px solid var(--shopee-orange);
+        }
+
+        /* FOOTER (Poin B.8) */
+        footer {
+            background: white;
+            padding: 30px;
+            text-align: center;
+            border-top: 4px solid var(--shopee-orange);
+            margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            .gallery-grid { grid-template-columns: repeat(1, 1fr); }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-flex">
+            <a href="index.html" class="logo">musiKita</a>
+            <nav>
+                <a href="index.html">BERANDA</a>
+                <a href="gallery.html">GALLERY</a>
+                <a href="form.html">PEMESANAN</a>
+                <a href="about.html">TENTANG KAMI</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="gallery-section">
+            <div class="gallery-header">
+                <h2>Gallery Koleksi Alat Musik</h2>
+                <p>Jelajahi detail produk unggulan kami dengan kualitas premium.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://stevesmusic.com/cdn/shop/files/79158.jpg" alt="Drum Set">
+                    <div class="gallery-desc">
+                        <span class="tag-kategori">Full Kit</span>
+                        <h3>Yamaha Rydeen Series</h3>
+                        <p>Set drum akustik lengkap dengan shell kayu poplar premium. Menghasilkan suara yang punchy dan cocok untuk berbagai genre musik dari rock hingga jazz.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://media.sweetwater.com/m/products/image/d7bc19c00bmTFZXyqdHTYzPIwOwRIgegFC3swqua.jpg" alt="Snare Drum">
+                    <div class="gallery-desc">
+                        <span class="tag-kategori">Snare</span>
+                        <h3>Tama S.L.P G-Maple</h3>
+                        <p>Snare drum berbahan kayu Maple tebal (10mm) yang memberikan karakter suara sangat nyaring (bright) dengan volume yang powerful.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.eBVOhdUtmegqkaHe-dtGnAAAAA?rs=1" alt="Cymbal">
+                    <div class="gallery-desc">
+                        <span class="tag-kategori">Cymbal</span>
+                        <h3>Zildjian A Custom</h3>
+                        <p>Cymbal legendaris dengan finishing brilliant. Memberikan respon yang sangat cepat dan suara yang jernih saat dipukul.</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://media.musiciansfriend.com/is/image/MMGS7/5000-Series-Single-Turbo-Bass-Drum-Pedal/H86255000000000-00-1600x1600.jpg" alt="Hardware">
+                    <div class="gallery-desc">
+                        <span class="tag-kategori">Hardware</span>
+                        <h3>DW 5000 Series Pedal</h3>
+                        <p>Pedal bass drum profesional dengan sistem rantai ganda. Sangat responsif, kuat, dan menjadi standar drummer dunia.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>CopyRight &copy; 2026 | [JASON VITO] | [251011700162] | [SIFP003]</p>
+    </footer>
+
+</body>
+</html>

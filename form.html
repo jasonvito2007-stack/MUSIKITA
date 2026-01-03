@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | musiKita</title>
+    <style>
+        :root {
+            --shopee-orange: #ee4d2d;
+            --bg-gray: #f5f5f5;
+            --white: #ffffff;
+            --border-color: #dbdbdb;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            background-color: var(--bg-gray);
+            color: #222;
+        }
+
+        /* HEADER & NAV (Konsisten dengan Beranda) */
+        header {
+            background: var(--shopee-orange);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .nav-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo { color: white; font-size: 24px; font-weight: bold; text-decoration: none; }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        /* FORM PEMESANAN (Poin B.7) */
+        .checkout-container {
+            max-width: 800px;
+            margin: 30px auto;
+            background: var(--white);
+            padding: 25px;
+            border-radius: 3px;
+            box-shadow: 0 1px 1px rgba(0,0,0,0.05);
+        }
+
+        .checkout-header {
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            color: var(--shopee-orange);
+        }
+
+        .checkout-header h2 { margin: 0; font-size: 20px; }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        .form-group input, 
+        .form-group select, 
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--border-color);
+            border-radius: 2px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .form-group input:focus {
+            border-color: var(--shopee-orange);
+        }
+
+        .checkout-summary {
+            background: #fffcf5;
+            border: 1px solid #f9ede5;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        .btn-pesan {
+            background: var(--shopee-orange);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            border-radius: 2px;
+            transition: background 0.2s;
+        }
+
+        .btn-pesan:hover {
+            background: #d73211;
+        }
+
+        /* FOOTER (Poin B.8) */
+        footer {
+            background: white;
+            padding: 30px;
+            text-align: center;
+            border-top: 4px solid var(--shopee-orange);
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-flex">
+            <a href="index.html" class="logo">musiKita</a>
+            <nav>
+                <a href="index.html">BERANDA</a>
+                <a href="gallery.html">GALLERY</a>
+                <a href="form.html">PEMESANAN</a>
+                <a href="about.html">TENTANG KAMI</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="checkout-container">
+            <div class="checkout-header">
+                <h2>Alamat Pengiriman</h2>
+            </div>
+
+            <form action="#" id="orderForm">
+                <div class="form-group">
+                    <label>Nama Lengkap</label>
+                    <input type="text" placeholder="Masukkan nama penerima" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Nomor Telepon</label>
+                    <input type="tel" placeholder="Contoh: 08123456789" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Produk yang Dipesan</label>
+                    <select required>
+                        <option value="">-- Pilih Produk --</option>
+                        <option>Yamaha Rydeen 5-Piece Kit</option>
+                        <option>Pearl Export EXX Drum Set</option>
+                        <option>Tama S.L.P G-Maple Snare</option>
+                        <option>Zildjian A Custom Crash 16"</option>
+                        <option>DW 5000 Series Pedal</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Alamat Lengkap</label>
+                    <textarea rows="4" placeholder="Nama Jalan, Gedung, No. Rumah, RT/RW, Kecamatan, Kota" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Metode Pembayaran</label>
+                    <select>
+                        <option>ShopeePay</option>
+                        <option>Transfer Bank (Virtual Account)</option>
+                        <option>Alfamart / Indomaret</option>
+                        <option>COD (Bayar di Tempat)</option>
+                    </select>
+                </div>
+
+                <div class="checkout-summary">
+                    <p style="color: #888; font-size: 13px;">Dengan mengeklik "Buat Pesanan", Anda menyetujui Syarat & Ketentuan yang berlaku.</p>
+                    <button type="submit" class="btn-pesan">BUAT PESANAN</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>CopyRight &copy; 2026 | [JASON VITO] | [251011700162] | [SIFP003]</p>
+    </footer>
+
+    <script>
+        // Tambahan sedikit interaksi form
+        document.getElementById('orderForm').onsubmit = function(e) {
+            e.preventDefault();
+            alert('Pesanan Anda sedang diproses! Terima kasih telah belanja di musiKita.');
+        };
+    </script>
+</body>
+</html>

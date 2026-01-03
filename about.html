@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami | musiKita</title>
+    <style>
+        :root {
+            --shopee-orange: #ee4d2d;
+            --bg-gray: #f5f5f5;
+            --white: #ffffff;
+            --text-muted: #757575;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            background-color: var(--bg-gray);
+            color: #222;
+            line-height: 1.6;
+        }
+
+        /* HEADER & NAV (Konsisten 4 Halaman) */
+        header {
+            background: var(--shopee-orange);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .nav-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo { color: white; font-size: 24px; font-weight: bold; text-decoration: none; }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        /* CONTENT TENTANG KAMI */
+        .about-section {
+            margin: 30px auto;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 3px;
+            box-shadow: 0 1px 1px rgba(0,0,0,0.05);
+        }
+
+        .about-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .about-header h2 {
+            color: var(--shopee-orange);
+            font-size: 28px;
+            text-transform: uppercase;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .about-text h3 {
+            color: #333;
+            border-left: 4px solid var(--shopee-orange);
+            padding-left: 15px;
+            margin-top: 25px;
+        }
+
+        .contact-info {
+            background: #fffcf5;
+            border: 1px solid #f9ede5;
+            padding: 20px;
+            margin-top: 30px;
+            border-radius: 4px;
+        }
+
+        /* FOOTER (Poin B.8) */
+        footer {
+            background: white;
+            padding: 30px;
+            text-align: center;
+            border-top: 4px solid var(--shopee-orange);
+            margin-top: 50px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .about-grid { grid-template-columns: 1fr; }
+            .about-header h2 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-flex">
+            <a href="index.html" class="logo">musiKita</a>
+            <nav>
+                <a href="index.html">BERANDA</a>
+                <a href="gallery.html">GALLERY</a>
+                <a href="form.html">PEMESANAN</a>
+                <a href="about.html">TENTANG KAMI</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="about-section">
+            <div class="about-header">
+                <h2>Tentang musiKita</h2>
+                <p>Destinasi Utama Para Drummer Indonesia Sejak 2010</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1556740758-90de374c12ad?q=80&w=800" alt="Toko musiKita">
+                </div>
+                <div class="about-text">
+                    <h3>Visi & Misi</h3>
+                    <p>MusiKita hadir untuk mendukung kreativitas pemusik Indonesia dengan menyediakan instrumen drum dan perkusi berkualitas dunia dengan harga yang kompetitif.</p>
+                    
+                    <h3>Kualitas Terjamin</h3>
+                    <p>Kami bekerja sama langsung dengan distributor resmi brand ternama seperti Yamaha, Tama, Pearl, dan Zildjian untuk memastikan setiap produk yang Anda beli adalah 100% original.</p>
+                    
+                    <div class="contact-info">
+                        <strong>📍 Lokasi Toko:</strong><br>
+                        Jl. Puspitek Raya No. 10, Serpong<br>
+                        Tangerang Selatan, Banten<br><br>
+                        <strong>📞 Hubungi Kami:</strong><br>
+                        WhatsApp: 0812-XXXX-XXXX<br>
+                        Email: info@musikita.com
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>CopyRight &copy; 2026 | <strong>[JASON VITO]</strong> | <strong>[251011700162]</strong> | <strong>[SIFP003]</strong></p>
+        <p style="font-size: 11px; color: #999;">Tugas Pemrograman Web I - Universitas Pamulang</p>
+    </footer>
+
+</body>
+</html>
